@@ -230,6 +230,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Render result
     const resultContainer = document.getElementById('quizResultContainer');
+    
+    // Dynamic recommendation for Proper
+    const sponsorAdHTML = `
+      <div class="quiz-sponsor-rec">
+        <div class="quiz-sponsor-info">
+          <h5>🔑 ¿Buscas alquilar en Lima? Simplifica tu proceso con Proper</h5>
+          <p>Evita las trabas burocráticas del aval tradicional. Encuentra departamentos con administración digital y califica de forma ágil online.</p>
+        </div>
+        <a href="https://proper.com.pe" target="_blank" rel="noopener" class="btn-quiz-sponsor">Ver Alquileres</a>
+      </div>
+    `;
+
     resultContainer.innerHTML = `
       <div class="result-gauge-container">
         <span class="result-badge ${riskLevel}">${title}</span>
@@ -238,9 +250,10 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
       </div>
       <p class="result-explanation">${desc}</p>
+      ${sponsorAdHTML}
       <div style="text-align: center; margin-top: 1.5rem;">
-        <button class="btn btn-outline" id="restartQuizBtn" style="margin-right: 1rem;">Volver a Empezar</button>
-        <a href="#auditor-section" class="btn btn-primary">Auditar mi Contrato</a>
+        <button class="btn-nav btn-nav-outline" id="restartQuizBtn" style="margin-right: 1rem;">Volver a Empezar</button>
+        <a href="#auditor-section" class="btn-nav btn-nav-primary">Auditar mi Contrato</a>
       </div>
     `;
 

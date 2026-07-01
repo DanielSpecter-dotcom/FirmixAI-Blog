@@ -53,6 +53,19 @@ Aquí es donde las cosas se ponen grises y donde muchos propietarios abusan de l
 
 ---
 
+## 🤝 Alianza Estratégica: ¿Buscas alquilar en Lima? Simplifica tus requisitos con Proper 🔑
+
+Alquilar un departamento en el Perú no tiene por qué ser una pesadilla de trámites y avales inalcanzables.
+
+Por eso, nos hemos aliado con **Proper**, la plataforma proptech que digitaliza y simplifica los alquileres en el mercado peruano. Con Proper puedes:
+* **Requisitos Flexibles:** Tu calificación se basa en tu solvencia real, reduciendo las trabas del aval tradicional con propiedad raíz.
+* **Contratos 100% Digitales:** Firma tu contrato de arrendamiento desde cualquier lugar de forma segura y legal.
+* **Gestión Centralizada:** Controla tus pagos y comunícate con la administración en una sola plataforma.
+
+👉 **[Ver alquileres disponibles en Proper Perú](https://proper.com.pe)**
+
+---
+
 ## 💡 Hacks para que no te jueguen sucio al salir
 
 Para que la **devolución de garantía de alquiler** sea un proceso rápido y sin sorpresas, te recomendamos seguir estos tres pasos:
